@@ -302,11 +302,11 @@ h1.in .ch{opacity:1;transform:none}
         <span class="cap">Reinforced concrete</span>
       </div>
       <div class="fig">
-        <span class="num" data-value="310" data-format="plain">310<sup class="sfx">+</sup></span>
+        <span class="num" data-value="290" data-format="plain">290<sup class="sfx">+</sup></span>
         <span class="cap">Projects</span>
       </div>
     </div>
-    <p class="closing">More than 310 projects across Egypt: residential developments nationwide, and commercial hubs in New Obour City.</p>
+    <p class="closing">More than 290 projects across Egypt: residential developments in Obour and New Cairo, and commercial hubs in New Obour City.</p>
   </section>
 
   <button class="row glass call" id="callBtn" aria-haspopup="dialog">
@@ -381,7 +381,7 @@ h1.in .ch{opacity:1;transform:none}
   <h2 id="st">Ezzeldeen Khodir</h2>
   <p id="num2"></p>
   <a class="row glass" id="tel"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><span class="tx"><b>Call</b></span></a>
-  <a class="row glass" id="wa" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 20l1.4-4.2A8 8 0 1 1 8.2 18.6z"/><path d="M9 9.5c.3 2 2.5 4.2 4.5 4.5l1.2-1.2-1.8-1-.8.6c-.8-.4-1.5-1.1-1.9-1.9l.6-.8-1-1.8z"/></svg></span><span class="tx"><b>WhatsApp</b></span></a>
+  <a class="row glass" id="sms"><span class="ic"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H5l-2 2V12a8 8 0 0 1 8-8h2a8 8 0 0 1 8 8z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></svg></span><span class="tx"><b>SMS</b></span></a>
   <button class="row glass" id="cp"><span class="ic"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="3"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg></span><span class="tx"><b>Copy number</b></span></button>
   <button class="row glass x" id="cl">Close</button>
 </div>
@@ -394,7 +394,7 @@ const pretty = PHONE.replace(/^(\d{4})(\d{3})(\d{4})$/, "$1 $2 $3");
 const $ = id => document.getElementById(id);
 $("num").textContent = pretty; $("num2").textContent = pretty;
 $("tel").href = "tel:+" + intl;
-$("wa").href = "https://wa.me/" + intl + "?text=" + WA_TEXT;
+$("sms").href = "sms:+" + intl;
 const sheet = $("sheet"), veil = $("veil");
 let opener = null;
 function open_(on){
