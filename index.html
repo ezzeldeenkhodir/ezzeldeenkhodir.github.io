@@ -510,6 +510,8 @@ function waSend(list){
 const psheet = $("psheet");
 function openProj(id, trigger){
   const d = PROJ[id]; if(!d) return;
+  /* Reveal has its own page: the master plan, with live prices per building. */
+  if(id === "reveal"){ window.location.href = "reveal.html"; return; }
   $("pst").textContent = d.name;
   $("psub").textContent = d.city;
   const im = $("pimg"); im.src = d.img; im.alt = d.name + ", " + d.city;
