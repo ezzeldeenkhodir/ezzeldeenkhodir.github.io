@@ -846,7 +846,7 @@ $("cp").onclick = async () => {
     // joining, so the name is written whole in the language's own script
     var h1 = document.querySelector('main h1');
     if(h1){
-      var names = lang === 'ar' ? ['عزالدين','خضير'] : ['Ezzeldeen','Khodir'];
+      var names = lang === 'ar' ? ['عز الدين','خضير'] : ['Ezzeldeen','Khodir'];
       h1.setAttribute('aria-label', names.join(' '));
       h1.classList.add('in');
       h1.innerHTML = '<span class="wd">' + names[0] + '</span><span class="wd">' + names[1] + '</span>';
